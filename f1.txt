@@ -1,3 +1,4 @@
 hello iti
 secret=conflict
 hello muhanad
+hard reset
